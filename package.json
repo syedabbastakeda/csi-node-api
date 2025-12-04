@@ -1,0 +1,9 @@
+{
+  "name": "csi-ui-server",
+  "version": "1.0.0",
+  "description": "The microservice acts as connection layer to database and UI with authorization.",
+  "main": "app.ts",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
